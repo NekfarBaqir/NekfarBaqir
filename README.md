@@ -1,8 +1,5 @@
 ### Hi there 👋
 
-
-<a href="https://app.daily.dev/baqirnekfar"><img src="https://api.daily.dev/devcards/v2/RIzjUFiciQ3Y0pGYWhwQZ.png?r=ln6" width="356" alt="Baqir Nekfar's Dev Card"/></a>
-<br>
 I am a  frontend Engineer, working on thrilling and usefull applications experienced by tons of people every day.
 
 - 📚 Curently working with Typescript, React, Nextjs, TailwindCSS & Web3 Technologies on amazing apps.
