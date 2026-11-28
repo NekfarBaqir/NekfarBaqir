@@ -1,17 +1,17 @@
-### Hi there 👋
+# Hi, I'm Baqir 👋
+AI Product Engineer. I take products from idea to launch: designed with AI, built, and powered by AI.
 
-I am a  frontend Engineer, working on thrilling and usefull applications experienced by tons of people every day.
+**What I build**
+- AI-powered websites that answer your visitors
+- AI agents that talk to customers and take orders, in Dari, Pashto or English
+- Complete AI products and MVPs, from first sketch to launch
 
-- 📚 Curently working with Typescript, React, Nextjs, TailwindCSS & Web3 Technologies on amazing apps.
-- 👯 Learning and dive deeper into Typescript and Frontend testing (React testing, jest & cypres) & AI Powered Engineering.
+**Selected work**
+- TOEFLPrep: AI-graded TOEFL practice, built end to end
+- Doctor: offline clinic software with a medical AI model running locally
+- RoVR: AI-native healthcare platforms, cut initial load from 20 MB to 765 KB
 
+**Stack:** React · Next.js · TypeScript · Node · LLMs · AI agents
 
-<h3> 🤝🏻 Connect with Me </h3>
-
-<p align="left">
-&nbsp; <a href="https://twitter.com/BNekfar" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/plasticine/100/000000/twitter.png" width="50" /></a>  
-&nbsp; <a href="https://www.instagram.com/baqirnekfar/" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/plasticine/100/000000/instagram-new.png" width="50" /></a>  
-&nbsp; <a href="https://www.linkedin.com/in/baqirnekfar123/" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/plasticine/100/000000/linkedin.png" width="50" /></a>
-&nbsp; <a href="mailto:baqirnekfarmaqsudi@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/plasticine/100/000000/gmail.png"  width="50" /></a>
-</p>
-
+I share every build on YouTube and Instagram.
+Book a free 20-minute AI audit: https://baqirnekfar.com
